@@ -1,1 +1,1 @@
-Welcome to the Tomat0-Compiler wiki!
+Homepage for the tomat0 compiler wiki. 
