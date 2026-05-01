@@ -1,7 +1,8 @@
 ## [Home](Home)
 
-[AST Structure](AST-Structure)
+[Syntax](Tomat0-Syntax)
 
+[AST Structure](AST-Structure)
 
 [Dev Log](Dev-Log)
 
