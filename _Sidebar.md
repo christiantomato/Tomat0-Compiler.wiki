@@ -1,5 +1,4 @@
-## HOME
-
-- [Dev Log](Dev-Log)
-- [AST Structure](AST-Structure)
+# [Home](Home)
+[Dev Log](Dev-Log)
+[AST Structure](AST-Structure)
 
