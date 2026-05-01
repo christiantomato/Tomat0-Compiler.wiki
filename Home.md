@@ -2,6 +2,6 @@
 Here you can find a bunch of documentation for my compiler. 
 
 ## Links:
-[Dev Journal](Dev-Log)
+[Dev Log](Dev-Log)
 
 [AST Structure](AST-Structure)
