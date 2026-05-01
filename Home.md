@@ -1,7 +1,8 @@
 # Homepage for the Tomat0 Compiler Wiki.
-Here you can find a bunch of documentation for my compiler. 
+Here you can find documentation for my compiler. 
 
 ## Links:
-[Dev Log](Dev-Log)
 
 [AST Structure](AST-Structure)
+
+[Dev Log](Dev-Log)
