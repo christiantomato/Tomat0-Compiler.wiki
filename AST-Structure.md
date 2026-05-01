@@ -11,6 +11,7 @@ int myOtherVar = 10 * 2
 
 AST for main.tmt should then look like:
 
+```
 NODE: AST_PROGRAM
     NODE: AST_VARIABLE_DECLARATION
     variable_type = "int"
@@ -36,3 +37,4 @@ NODE: AST_PROGRAM
             NODE: AST_INTEGER
             value = 2
         operand = '*'
+```
