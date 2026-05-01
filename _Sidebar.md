@@ -1,4 +1,5 @@
 ## HOME
 
+- [Dev Log](Dev-Log)
 - [AST Structure](AST-Structure)
-- [Dev Journal](Dev-Journal)
+
