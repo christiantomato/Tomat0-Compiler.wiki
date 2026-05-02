@@ -1,4 +1,15 @@
-### May 1st 2026:
+## May 1st 2026:
+
+### Tasks
 - Familiarizing myself with the code base again after a long time away. 
 - Created wiki pages to add documentation and logs to help keep future me on track. 
-- Set up Doxygen and commented some files. 
+- Set up Doxygen for documentation.
+- Changes to array_list.h/array_list.c: 
+   - ensured expand_capacity() in array list was private.
+   - cleaned free function.
+   - commented using Doxygen conventions. 
+
+### TODO
+- Continue reading through code in the workflow order (go through lexical analysis, parsing, ...) and comment using Doxygen, 
+  to get up to date with the current codebase. 
+- After that is done, need to get back to work on code gen and fix some bugs with parsing. 
