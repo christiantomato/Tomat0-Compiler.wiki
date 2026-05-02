@@ -13,3 +13,5 @@
 - Continue reading through code in the workflow order (go through lexical analysis, parsing, ...) and comment using Doxygen, 
   to get up to date with the current codebase. 
 - After that is done, need to get back to work on code gen and fix some bugs with parsing. 
+
+## May 2nd 2026: 
