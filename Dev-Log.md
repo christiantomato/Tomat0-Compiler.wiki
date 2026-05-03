@@ -15,3 +15,12 @@
 - After that is done, need to get back to work on code gen and fix some bugs with parsing. 
 
 ## May 2nd 2026: 
+
+### Tasks
+- Went through token.h and did the Doxygen comments. 
+- Removed struct tag and left typedef alias for cleanliness, and made Doxygen parsing easier / make more sense. 
+
+### TODO
+- Go through token.c and then lexer.h/lexer.c. 
+
+## May 3rd, 2026:
