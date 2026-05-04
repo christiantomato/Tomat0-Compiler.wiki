@@ -24,3 +24,12 @@
 - Go through token.c and then lexer.h/lexer.c. 
 
 ## May 3rd, 2026:
+
+### Tasks
+- Went through the lexical analysis flow.
+- Made functions in lexer.c which should have been private, private. 
+- Doxygen comments for lexer.h/lexer.c complete. 
+
+### TODO
+- Go through file_reader.h/file_reader.c (read and do Doxygen). 
+- Go through main and follow the next step of flow (syntactic analysis). 
