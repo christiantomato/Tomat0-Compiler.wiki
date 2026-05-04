@@ -1,6 +1,6 @@
 ## May 1st 2026:
 
-### Tasks
+### Completed
 - Familiarizing myself with the code base again after a long time away. 
 - Created wiki pages to add documentation and logs to help keep future me on track. 
 - Set up Doxygen for documentation.
@@ -16,7 +16,7 @@
 
 ## May 2nd 2026: 
 
-### Tasks
+### Completed
 - Went through token.h and did the Doxygen comments. 
 - Removed struct tag and left typedef alias for cleanliness, and made Doxygen parsing easier / make more sense. 
 
@@ -25,7 +25,7 @@
 
 ## May 3rd, 2026:
 
-### Tasks
+### Completed
 - Went through the lexical analysis flow.
 - Made functions in lexer.c which should have been private, private. 
 - Doxygen comments for lexer.h/lexer.c complete. 
