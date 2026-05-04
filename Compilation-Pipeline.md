@@ -7,13 +7,13 @@ This is the first phase in the compilation process. The source code is turned in
 
 ### File References: 
 
-- [array_list](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/array_list.h)
+- [array_list.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/array_list.h) / [array_list.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/array_list.c)
 
-- [file_reader](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/file_reader.h)
+- [file_reader.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/file_reader.h) / [file_reader.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/file_reader.c)
 
-- [token](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/token.h)
+- [token.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/token.h) / [token.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/token.c)
 
-- [lexer](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/lexer.h)
+- [lexer.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/lexer.h) / [lexer.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/lexer.c)
 
 ### 1. Read Source Code.
 
@@ -58,6 +58,10 @@ The Tomat0 Compiler implements this with a [Top Down Recursive Descent](https://
 
 ### File References: 
 
+- [ast_node.h]() / [ast_node.c]
 
+- [parser.h]() / [parser.c]()
+
+### 1. Parser parse
 
 # ARM Code Generation
