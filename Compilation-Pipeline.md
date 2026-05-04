@@ -1,4 +1,38 @@
-# Lexical Analysis
+# 1. Lexical Analysis
+
+## Overview: 
+This is the first phase in the compilation process. The source code is turned into meaningful units, referred to as "tokens". The character stream is read left to right, character by character, identifying keywords and identifiers while ignoring white space and comments. The processed tokens will then be passed to the next phase. 
+
+## Implementation: 
+
+### 1. Read Source Code
+
+In the main entry point, main.c, we start by reading the reading the source code in the .tmt file using file_reader.h. 
+
+```c
+//read tomat0 code from file
+char* file_contents = read_file("main.tmt");
+```
+
+We then create a lexer which will tokenize those contents and place them into an array list. 
+
+```c
+//initalize the lexer with contents, tokenize and store all to a list
+Lexer* my_lexer = init_lexer(file_contents);
+List* tokens_list = tokenize_all(my_lexer);
+```
+
+Tokens are then written to a CSV for debugging purposes, and freeing the memory for the lexer concludes this phase. 
+
+```c
+//write all the tokens to a file
+FILE* tokens_file = fopen("output/tokens_output.csv", "w");
+print_list(tokens_file, tokens_list, token_to_str);
+fclose(tokens_file);
+
+//free the lexer, it has done its job
+free_lexer(my_lexer);
+```
 
 # Syntactic Analysis
 
