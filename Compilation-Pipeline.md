@@ -5,6 +5,16 @@ This is the first phase in the compilation process. The source code is turned in
 
 ## Implementation: 
 
+### File References: 
+
+- array_list.h / array_list.c
+
+- file_reader.h / file_reader.c
+
+- token.h / token.c
+
+- lexer.h / lexer.c
+
 ### 1. Read Source Code.
 
 In the main entry point, main.c, we start by reading the reading the source code in the .tmt file using file_reader.h. 
