@@ -51,7 +51,7 @@ free_lexer(my_lexer);
 ## Overview: 
 This is the second phase in the compilation process. The generated list of tokens are assessed by a parser to determine the grammar of the statement, and an [abstract syntax tree](https://github.com/christiantomato/Tomat0-Compiler/wiki/AST-Structure) is generated to represent the logical structure of the source code. 
 
-The parsing method used by the Tomat0 compiler processes tokens left to right, one at a time, and determines the grammar of statements using a _leftmost derivation_ ([LL(1) Parsing](https://en.wikipedia.org/wiki/LL_parser). 
+The parsing method used by the Tomat0 compiler processes tokens left to right, one at a time, and determines the grammar of statements using a _leftmost derivation_ [(LL(1) Parsing)](https://en.wikipedia.org/wiki/LL_parser). 
 
 ## Implementation: 
 The Tomat0 Compiler uses _Top Down Recursive Descent Parsing
