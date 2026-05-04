@@ -29,6 +29,7 @@
 - Went through the lexical analysis flow.
 - Made functions in lexer.c which should have been private, private. 
 - Doxygen comments for lexer.h/lexer.c complete. 
+- Created and worked on Compilation Pipeline wiki to outline clear flow.
 
 ### TODO
 - Go through file_reader.h/file_reader.c (read and do Doxygen). 
