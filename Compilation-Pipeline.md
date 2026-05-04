@@ -54,7 +54,7 @@ This is the second phase in the compilation process. The generated list of token
 The parsing method used by the Tomat0 compiler processes tokens left to right, one at a time, and determines the grammar of statements using a _leftmost derivation_ [(LL(1) Parsing)](https://en.wikipedia.org/wiki/LL_parser). 
 
 ## Implementation: 
-The Tomat0 Compiler uses _Top Down Recursive Descent Parsing
+The Tomat0 Compiler implements this with a [Top Down Recursive Descent](https://en.wikipedia.org/wiki/Recursive_descent_parser) method.
 
 ### File References: 
 
