@@ -34,3 +34,17 @@
 ### TODO
 - Go through file_reader.h/file_reader.c (read and do Doxygen). 
 - Go through main and follow the next step of flow (syntactic analysis). 
+
+## May 4th, 2026:
+
+### Completed
+- Documented file_reader. 
+- Reminded myself on the syntactic analysis theory, documented in the Compilation Pipeline wiki.
+   - Reviewed LL(1) Parsers and the recursive descent algorithm. 
+- Documented ast_node.h and removed unnecessary struct tags for clarity. 
+- Documented ast_node.c and discovered conflicts with memory freeing, initiating a reflection on ownership throughout the pipeline: 
+   - During parsing, token strings will be duplicated with strdup(), and then the tokens list can be freed along with the parser. 
+   - The generated ASTNode root will live through the code gen pass and can then be freed once the assembly is written. 
+
+### TODO
+
