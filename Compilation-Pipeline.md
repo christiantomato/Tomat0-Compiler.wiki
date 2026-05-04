@@ -5,7 +5,7 @@ This is the first phase in the compilation process. The source code is turned in
 
 ## Implementation: 
 
-### 1. Read Source Code
+### 1. Read Source Code.
 
 In the main entry point, main.c, we start by reading the reading the source code in the .tmt file using file_reader.h. 
 
@@ -14,6 +14,7 @@ In the main entry point, main.c, we start by reading the reading the source code
 char* file_contents = read_file("main.tmt");
 ```
 
+### 2. Tokenize.
 We then create a lexer which will tokenize those contents and place them into an array list. 
 
 ```c
@@ -22,6 +23,7 @@ Lexer* my_lexer = init_lexer(file_contents);
 List* tokens_list = tokenize_all(my_lexer);
 ```
 
+### 3. Deallocate. 
 Tokens are then written to a CSV for debugging purposes, and freeing the memory for the lexer concludes this phase. 
 
 ```c
