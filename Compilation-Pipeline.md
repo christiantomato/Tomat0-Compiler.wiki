@@ -33,7 +33,7 @@ Lexer* my_lexer = init_lexer(file_contents);
 List* tokens_list = tokenize_all(my_lexer);
 ```
 
-### 3. Deallocate. 
+### 3. Deallocate Lexer. 
 Tokens are then written to a CSV for debugging purposes, and freeing the memory for the lexer concludes this phase. 
 
 ```c
