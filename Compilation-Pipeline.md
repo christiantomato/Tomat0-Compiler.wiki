@@ -7,13 +7,13 @@ This is the first phase in the compilation process. The source code is turned in
 
 ### File References: 
 
-- array_list.h / array_list.c
+- [array_list](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/array_list.h)
 
-- file_reader.h / file_reader.c
+- [file_reader](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/file_reader.h)
 
-- token.h / token.c
+- [token](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/token.h)
 
-- lexer.h / lexer.c
+- [lexer](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/lexer.h)
 
 ### 1. Read Source Code.
 
