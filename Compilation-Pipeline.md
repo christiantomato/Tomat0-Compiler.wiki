@@ -1,3 +1,5 @@
+This page goes over the the execution flow, following code from [main.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/main.c)
+
 # 1. Lexical Analysis
 
 ## Overview: 
