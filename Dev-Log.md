@@ -53,5 +53,11 @@
 ## May 5th, 2026:
 
 ### Completed
+- Cleaned parser.h / parser.c
+   - Made helper methods private.
+   - Doxygen comments for docs.
+   - Rework freeing. 
+- Ensured correct freeing and ownership through each compilation stage, by modifying free_ast_node and free_parser. 
 
 ### Todo
+- Code generation rework? 
