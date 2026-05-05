@@ -47,4 +47,11 @@
    - The generated ASTNode root will live through the code gen pass and can then be freed once the assembly is written. 
 
 ### TODO
+- Rewrite free algorithm for ast_node. 
+- Go through parser.h and parser.c and review freeing. 
 
+## May 5th, 2026:
+
+### Completed
+
+### Todo
