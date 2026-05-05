@@ -20,7 +20,7 @@ This is the first phase in the compilation process. The source code is turned in
 In the main entry point, main.c, we start by reading the reading the source code in the .tmt file using file_reader.h. 
 
 ```c
-//read tomat0 code from file
+//read tomat0 source code from file
 char* file_contents = read_file("main.tmt");
 ```
 
