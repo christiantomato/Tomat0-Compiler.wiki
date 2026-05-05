@@ -60,4 +60,6 @@
 - Ensured correct freeing and ownership through each compilation stage, by modifying free_ast_node and free_parser. 
 
 ### TODO
-- Code generation rework? 
+- REWORK.
+- I want to introduce proper scope to create stack frames, and use hashing for symbol tables instead of a linear search.
+- Will be branching for a while...
