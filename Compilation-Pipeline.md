@@ -61,7 +61,7 @@ The Tomat0 Compiler implements this with a [Top Down Recursive Descent](https://
 
 - [parser.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/parser.h) / [parser.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/parser.c)
 
-### 1. Parser Parse
+### 1. Parse
 After initializing the symbol table and the parser with the tokens, we call the parse method which returns the root node of the abstract syntax tree. 
 
 ```c
