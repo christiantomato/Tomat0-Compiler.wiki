@@ -32,7 +32,7 @@ Lexer* my_lexer = init_lexer(file_contents);
 List* tokens_list = tokenize_all(my_lexer);
 ```
 
-### 3. Deallocate Lexer. 
+### 3. Write and Deallocate Lexer. 
 Tokens are then written to a CSV for debugging purposes, and freeing the memory for the lexer concludes this phase. 
 
 ```c
@@ -62,9 +62,29 @@ The Tomat0 Compiler implements this with a [Top Down Recursive Descent](https://
 - [parser.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/parser.h) / [parser.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/parser.c)
 
 ### 1. Parser Parse
+After initializing the symbol table and the parser with the tokens, we call the parse method which returns the root node of the abstract syntax tree. 
 
+```c
+//intialize the parser and symbol table
+Parser* my_parser = init_parser(tokens_list);
+SymbolTable* my_symbol_table = init_symbol_table();
 
+//parse everything and return the root node
+ASTNode* ast_root = parser_parse(my_parser, my_symbol_table);
+```
 
+### 2. Write and Deallocate.
+The representation of the ast is then written to a file for debugging purposes, and this phase is concluded by the freeing of the tokens list and the parser. 
 
+```c
+//write ast representation from root node now
+FILE* ast_file = fopen("output/ast_output.txt", "w");
+print_ast(ast_file, ast_root, 0);
+fclose(ast_file);
+
+//we can free the tokens and parser now
+free_list(tokens_list, free_token_wrapper);
+free_parser(my_parser);
+```
 
 # ARM Code Generation
