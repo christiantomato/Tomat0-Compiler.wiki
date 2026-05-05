@@ -59,5 +59,5 @@
    - Rework freeing. 
 - Ensured correct freeing and ownership through each compilation stage, by modifying free_ast_node and free_parser. 
 
-### Todo
+### TODO
 - Code generation rework? 
