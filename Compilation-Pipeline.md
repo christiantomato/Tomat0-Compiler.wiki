@@ -58,9 +58,9 @@ The Tomat0 Compiler implements this with a [Top Down Recursive Descent](https://
 
 ### File References: 
 
-- [ast_node.h]() / [ast_node.c]()
+- [ast_node.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/ast_node.h) / [ast_node.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/ast_node.c)
 
-- [parser.h]() / [parser.c]()
+- [parser.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/parser.h) / [parser.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/parser.c)
 
 ### 1. Parser Parse
 
