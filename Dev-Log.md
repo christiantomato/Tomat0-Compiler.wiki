@@ -63,3 +63,13 @@
 - REWORK.
 - I want to introduce proper scope to create stack frames, and use hashing for symbol tables instead of a linear search.
 - Will be branching for a while...
+
+## May 6th, 2026:
+
+### Completed
+- New branch: scope, where we implement scope correctly instead of just one global scope. Each scope will have its own symbol table, so we are implementing symbols correctly now with a hash table. 
+- Finished defining symbols in symbol.h and symbol.c
+- Finished the scope.h definition and hash_table.h
+
+### TODO
+- Implement the hash table (hash_table.c). 
