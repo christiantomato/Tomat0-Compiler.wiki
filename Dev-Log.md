@@ -1,4 +1,4 @@
-Rough bullet points on tasks completed, changes made, and things to do for myself.
+Rough bullet points on tasks completed, changes made, and things to do.
 
 ## May 1st 2026:
 
