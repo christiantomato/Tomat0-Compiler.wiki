@@ -1,3 +1,5 @@
+Rough bullet points on tasks completed, changes made, and things to do for myself.
+
 ## May 1st 2026:
 
 ### Completed
