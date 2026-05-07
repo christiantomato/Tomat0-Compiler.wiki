@@ -47,7 +47,7 @@ fclose(tokens_file);
 free_lexer(my_lexer);
 ```
 
-# 2. Syntactic Analysis
+# 2. Syntactic Analysis + Semantic Analysis
 
 ## Overview: 
 This is the second phase in the compilation process. The generated list of tokens are assessed by a parser to determine the grammar of the statement, and an [abstract syntax tree](https://github.com/christiantomato/Tomat0-Compiler/wiki/AST-Structure) is generated to represent the logical structure of the source code. 
