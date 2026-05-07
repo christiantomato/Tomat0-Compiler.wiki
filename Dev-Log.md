@@ -70,6 +70,14 @@
 - New branch: scope, where we implement scope correctly instead of just one global scope. Each scope will have its own symbol table, so we are implementing symbols correctly now with a hash table. 
 - Finished defining symbols in symbol.h and symbol.c
 - Finished the scope.h definition and hash_table.h
+- Implemented the hash_table.h with separate chaining and a polynomial hash code for the symbol name as key. 
+- Finished implementing the scope.c file. We are now setup to work closely on the parsing phase and do a _single pass semantic analysis_, adding variables to symbol tables as we parse. 
 
 ### TODO
-- Implement the hash table (hash_table.c). 
+- Rework ast_node to include the Symbol data type for members, instead of a char* var name? 
+- Conduct a single pass semantic analysis and figure out which data should live through to code gen. 
+- Proper code gen coming soon...
+
+## May 7th, 2026:
+
+
