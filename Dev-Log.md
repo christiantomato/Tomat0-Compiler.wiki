@@ -82,4 +82,16 @@ Rough bullet points on tasks completed, changes made, and things to do.
 
 ## May 7th, 2026:
 
+### Completed
+- Added a reference to scope for each ast node. 
+- Created a program struct which holds root node and list of scopes, to help with the scope ownership problem and freeing all of them after code gen. 
+- Created new branch, semantic-analysis
+   - In parser.c, used our knew classes to do semantic checks and add newly declared variables to the scopes symbol table. 
+- Currently we have just initialized a global scope. Going to get code gen properly working now before expanding to multiple scopes. 
+
+### TODO
+- Code Generation.
+   - Rework our old code gen so it is cleaner and more modular. 
+   - The ARM64 uses a full descending stack, so implement stack frames with that in mind. 
+   - Figure out if we are going to be using the 64 bit registers vs the lower halfs (what are the pros and cons?).
 
