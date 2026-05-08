@@ -76,15 +76,14 @@ The Tomat0 Compiler implements this with a [Top Down Recursive Descent](https://
 - [program.h]() / [program.c]()
 
 ### 1. Parse
-After initializing the symbol table and the parser with the tokens, we call the parse method which returns the root node of the abstract syntax tree. 
+After initializing the symbol table and the parser with the tokens, we call the parse method which returns the program representation, containing the ast root node and a list of scopes to deallocate later.
 
 ```c
 //intialize the parser and symbol table
 Parser* my_parser = init_parser(tokens_list);
-SymbolTable* my_symbol_table = init_symbol_table();
 
-//parse everything and return the root node
-ASTNode* ast_root = parser_parse(my_parser, my_symbol_table);
+//parse everything and return the program representation, containing ast root and scopes list.
+Program* program_representation = parser_parse(my_parser);
 ```
 
 ### 2. Write and Deallocate.
