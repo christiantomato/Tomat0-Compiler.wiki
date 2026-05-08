@@ -47,14 +47,16 @@ fclose(tokens_file);
 free_lexer(my_lexer);
 ```
 
-# 2. Syntactic Analysis + Semantic Analysis
+# 2. Syntactic Analysis + Semantic Analysis (Single Pass)
 
 ## Overview: 
 This is the second phase in the compilation process. The generated list of tokens are assessed by a parser to determine the grammar of the statement, and an [abstract syntax tree](https://github.com/christiantomato/Tomat0-Compiler/wiki/AST-Structure) is generated to represent the logical structure of the source code. This is the _syntactic analysis_.
 
 The parsing method used by the Tomat0 compiler processes tokens left to right, one at a time, and determines the grammar of statements using a _leftmost derivation_ [(LL(1) Parsing)](https://en.wikipedia.org/wiki/LL_parser). 
 
-During parsing, the Tomat0 compiler will also perform _semantic analysis_. This is where we check if our statements actually have logical meaning. For example, checking to make sure a variable has been declared before its use. High level languages usually do a semantic check after the syntactic analysis, but here we do it at the same time. An advantage here is that we save time, but this means that the Tomat0 language cannot do things like calling a function before it is declared. This is called a [Single Pass](https://www.geeksforgeeks.org/compiler-design/single-pass-two-pass-and-multi-pass-compilers/) compiler design. 
+During parsing, the Tomat0 compiler will also perform _semantic analysis_. This is where we check if our statements actually have logical meaning. For example, checking to make sure a variable has been declared before its use. We check scopes and their respective symbol tables (which are implemented with a hash table) to implement this. 
+
+High level languages usually do a semantic check after the syntactic analysis, but here we do it at the same time. An advantage here is that we save time, but this means that the Tomat0 language cannot do things like calling a function before it is declared. This is called a [Single Pass](https://www.geeksforgeeks.org/compiler-design/single-pass-two-pass-and-multi-pass-compilers/) compiler design. 
 
 ## Implementation: 
 The Tomat0 Compiler implements this with a [Top Down Recursive Descent](https://en.wikipedia.org/wiki/Recursive_descent_parser) method.
