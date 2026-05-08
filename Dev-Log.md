@@ -91,7 +91,7 @@ Rough bullet points on tasks completed, changes made, and things to do.
 
 ### TODO
 - Code Generation.
+   - Figure out if we are going to be using the 64 bit registers vs the lower halfs (what are the pros and cons?), and setting the offsets for each scopes symbol table add.
    - Rework our old code gen so it is cleaner and more modular. 
    - The ARM64 uses a full descending stack, so implement stack frames with that in mind. 
-   - Figure out if we are going to be using the 64 bit registers vs the lower halfs (what are the pros and cons?).
 
