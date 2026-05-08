@@ -92,7 +92,7 @@ The representation of the ast is then written to a file for debugging purposes, 
 ```c
 //write ast representation from root node now
 FILE* ast_file = fopen("output/ast_output.txt", "w");
-print_ast(ast_file, ast_root, 0);
+print_ast(ast_file, program_representation->root, 0);
 fclose(ast_file);
 
 //we can free the tokens and parser now
