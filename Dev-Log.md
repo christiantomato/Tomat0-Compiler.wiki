@@ -95,3 +95,19 @@ Rough bullet points on tasks completed, changes made, and things to do.
    - Rework our old code gen so it is cleaner and more modular. 
    - The ARM64 uses a full descending stack, so implement stack frames with that in mind. 
 
+## May 8th, 2026:
+
+### Completed
+- Reworked symbol struct to have a union to hold data based on what type of symbol it is (var, func). 
+- Added those changes to parsing.
+- Reviewed theory on stack frames. 
+- Learned ARM64 coding syntax like directives, register widths, important registers like x29 (fp). 
+- Thought about the global scope and how the main entry needs to create the very first stack frame.
+- created the arm64_generation header file and outlined the public functions to get a sense of flowww.
+
+### TODO
+- Take a little break and work on my syntax rules and add some fun key words.
+- Thinking about entry point, parsing rules.
+- Go over the symbol creation and table adding one more time and make sure it makes sense!!
+- Code gen soon.
+
