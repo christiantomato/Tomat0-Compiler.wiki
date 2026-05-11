@@ -133,5 +133,16 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ## May 11th, 2026:
 
 ### Completed
+- Added all needed ASTNodes.
+- Worked through parsing algorithm, adding parsing for functions and instructions like return statements.
+- Used scope to enter function scopes and put parameters in the symbol table.
+- Set parameter offsets (which are positive, and after FP and LR so +16 bytes).
+- Added semantic checks to functions.
+   - existence of function that is called.
+   - argument type checks. 
+   - correct amount of arguments.
 
 ### TODO
+- Add better parsing error handling. 
+- Develop an output of scopes after parsing for debugging. 
+- After we can seriously get to code gen!!!
