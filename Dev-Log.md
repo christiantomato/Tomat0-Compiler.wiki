@@ -111,3 +111,27 @@ Rough bullet points on tasks completed, changes made, and things to do.
 - Go over the symbol creation and table adding one more time and make sure it makes sense!!
 - Code gen soon.
 
+## May 9th, 2026:
+
+### Completed
+- Added all tokens that we will probably ever need, and keywords.
+- Decided to give up on float data. 
+- Decided to postpone conditionals until after code gen. 
+
+### TODO
+- Add the new ASTNodes and figure out how they should be defined. 
+- Drive home that ASTNodes should not contain symbol references, purely a syntactic model!!
+
+## May 10th, 2026:
+
+### Completed
+- Worked on function declaration node. 
+
+### TODO
+- Maybe make a parameter node. 
+
+## May 11th, 2026:
+
+### Completed
+
+### TODO
