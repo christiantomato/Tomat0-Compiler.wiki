@@ -87,15 +87,18 @@ Program* program_representation = parser_parse(my_parser);
 ```
 
 ### 2. Write and Deallocate.
-The representation of the ast is then written to a file for debugging purposes, and this phase is concluded by the freeing of the tokens list and the parser. 
+The ast representation and scope symbol tables are written to files for debugging purposes, and this phase is concluded by the freeing of the tokens list and the parser. 
 
 ```c
-//write ast representation from root node now
+//write ast representation from root node and print all scope symbol tables to files
+FILE* symbol_tables_file = fopen("output/tables_output.txt", "w");
 FILE* ast_file = fopen("output/ast_output.txt", "w");
 print_ast(ast_file, program_representation->root, 0);
+print_list(symbol_tables_file, program_representation->scopes, scope_to_str);
 fclose(ast_file);
+fclose(symbol_tables_file);
 
-//we can free the tokens and parser now
+//finally, free the tokens and parser now
 free_list(tokens_list, free_token_wrapper);
 free_parser(my_parser);
 ```
