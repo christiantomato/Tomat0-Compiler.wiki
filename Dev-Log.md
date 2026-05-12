@@ -146,3 +146,12 @@ Rough bullet points on tasks completed, changes made, and things to do.
 - Add better parsing error handling. 
 - Develop an output of scopes after parsing for debugging. 
 - After we can seriously get to code gen!!!
+
+## May 12th, 2026:
+
+### Completed
+- Added more graceful parser error handling.
+- Implemented output of scopes, and all data seems to be correct to go into arm generation.
+
+### TODO
+- Traverse AST and generate associated assembly code. 
