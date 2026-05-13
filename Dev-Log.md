@@ -154,4 +154,6 @@ Rough bullet points on tasks completed, changes made, and things to do.
 - Implemented output of scopes, and all data seems to be correct to go into arm generation.
 
 ### TODO
-- Traverse AST and generate associated assembly code. 
+- Create a context struct to pass into recursive walk.
+- Start generating assembly for really small programs with only global scope.
+- Add generation for global variables.
