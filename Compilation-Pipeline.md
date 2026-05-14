@@ -106,7 +106,7 @@ free_parser(my_parser);
 # ARM Code Generation
 
 ## Overview: 
-This is the last phase in the compilation process. 
+This is the final phase of the compilation process. The abstract syntax tree is traversed in a single pass to emit ARM64 assembly instructions. This pass handles the full life cycle of execution: constructing and collapsing stack frames, managing variable storage, and computing values.
 
 ### File References: 
 
@@ -115,3 +115,35 @@ This is the last phase in the compilation process.
 - [register_manager.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/register_manager.h) / [register_manager.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/register_manager.c)
 
 - [arm64_generation.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/arm64_generation.h) / [arm64_generation.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/arm64_generation.c)
+
+### 1. Generate Assembly
+File is opened and the code generation function is called, writing out the program. 
+
+```c
+//create the assembly file we will write to
+FILE* assembly_file = fopen("output/generated_asm.s", "w");
+//generate the assembly
+generate_assembly(assembly_file, program_representation);
+//close the file
+fclose(assembly_file);
+```
+
+### 2. Assemble and execute
+The assembly file is assembled by gcc, and the binary is executed.
+```c
+//make an executable
+system("gcc output/generated_asm.s -o tomat0executable");
+//move compiled Tomat0 file to output directory
+system("mv tomat0executable output");
+//execute
+system("./output/tomat0executable");
+```
+
+### 3. Free memory
+Finally, program memory is freed!
+```c
+//free the program
+free_program(program_representation);
+```
+
+if u read this u are cool :D
