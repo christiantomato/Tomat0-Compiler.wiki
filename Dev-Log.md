@@ -157,3 +157,19 @@ Rough bullet points on tasks completed, changes made, and things to do.
 - Create a context struct to pass into recursive walk.
 - Start generating assembly for really small programs with only global scope.
 - Add generation for global variables.
+
+## May 13th, 2026:
+
+### Completed
+- Created the context struct.
+- Created a updated register manager.
+- Wrote code gen to setup and collapse a stack frame, loading and storing variables.
+- Almost done our initial goal, having trouble with calling arms built in print tho
+
+### TODO
+- Fix integer printing
+- Continue code gen for other ast_nodes (do binary op next). 
+
+### May 14th, 2026:
+
+### Completed
