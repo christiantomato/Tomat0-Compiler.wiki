@@ -173,3 +173,11 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ### May 14th, 2026:
 
 ### Completed
+- Fixed integer printing. 
+- Generated assembly for binary and unary operations. 
+- Finished compilation pipeline wiki :)
+- Got shadow banned from github for trying to upload my documentation to github pages!!!!!!!!
+
+### TODO
+- Submit ticket to get unbanned 
+- Generate assembly for strings and functions. 
