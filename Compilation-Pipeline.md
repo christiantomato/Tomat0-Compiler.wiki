@@ -67,13 +67,13 @@ The Tomat0 Compiler implements this with a [Top Down Recursive Descent](https://
 
 - [parser.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/parser.h) / [parser.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/parser.c)
 
-- [scope.h]() / [scope.c]()
+- [scope.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/scope.h) / [scope.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/scope.c)
 
-- [hash_table.h]() / [hash_table.c]()
+- [hash_table.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/hash_table.h) / [hash_table.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/hash_table.c)
 
-- [symbol.h]() / [symbol.c]()
+- [symbol.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/symbol.h) / [symbol.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/symbol.c)
 
-- [program.h]() / [program.c]()
+- [program.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/program.h) / [program.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/program.c)
 
 ### 1. Parse
 After initializing the symbol table and the parser with the tokens, we call the parse method which returns the program representation, containing the ast root node and a list of scopes to deallocate later.
@@ -105,4 +105,13 @@ free_parser(my_parser);
 
 # ARM Code Generation
 
-...
+## Overview: 
+This is the last phase in the compilation process. 
+
+### File References: 
+
+- [codegen_context.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/codegen_context.h) / [codegen_context.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/codegen_context.c)
+
+- [register_manager.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/register_manager.h) / [register_manager.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/register_manager.c)
+
+- [arm64_generation.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/arm64_generation.h) / [arm64_generation.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/arm64_generation.c)
