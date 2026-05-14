@@ -108,6 +108,8 @@ free_parser(my_parser);
 ## Overview: 
 This is the final phase of the compilation process. The abstract syntax tree is traversed in a single pass to emit ARM64 assembly instructions. This pass handles the full life cycle of execution: constructing and collapsing stack frames, managing variable storage, and computing values.
 
+## Implementation: 
+
 ### File References: 
 
 - [codegen_context.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/codegen_context.h) / [codegen_context.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/codegen_context.c)
@@ -146,4 +148,5 @@ Finally, program memory is freed!
 free_program(program_representation);
 ```
 
+# The End
 if u read this u are cool :D
