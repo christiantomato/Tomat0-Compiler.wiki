@@ -64,21 +64,31 @@ sprout {
    ~ runtime end
    harvest tomato
 } 
+```
+
+### Conditional Statements
+//TODO
+
+### Global Scope
+//TODO
+
+### Function Declarations and Calls
+//TODO
 
 # Complete Keywords List
 The following words are reserved and cannot be used for identifier names.
 - **int**: Data type.
 - **string**: Data type.
 - **bool**: Data type.
-- func
-- print
-- if
-- while
-- true
-- false
-- is
-- yields
-- harvest
-- sprout
-- tomato
-- throw
+- **func**; Function declaration keyword.
+- **print**; Print statement keyword.
+- **if**; If statement keyword.
+- **while**; While loop keyword.
+- **true**; Keyword for true boolean value.
+- **false**; Keyword for false boolean value.
+- **is**; Denotes equality. 
+- **yields**; Return type keyword.
+- **harvest**; Return keyword.
+- **sprout**; Entry point keyword.
+- **tomato**; Keyword used in runtime stops.
+- **throw**; Keyword for immediate runtime kill. 
