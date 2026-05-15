@@ -1,10 +1,6 @@
 ### Example Code: 
 
 ```
-~ global variables
-int pi = 3
-string greeting = "hello world"
-
 ~ function declaration
 func calculate(int x) yields int {
     harvest x * 2 + 1
@@ -25,18 +21,6 @@ sprout {
 
 ```
 NODE: AST_GLOBAL
-	NODE: AST_VARIABLE_DECLARATION
-	data_type = TYPE_INT
-	variable_name = pi
-	assignment = 
-		NODE: AST_NUMBER
-		value = 3
-	NODE: AST_VARIABLE_DECLARATION
-	data_type = TYPE_STRING
-	variable_name = greeting
-	assignment = 
-		NODE: AST_STRING
-		value = 'hello world'
 	NODE: AST_FUNCTION_DECLARATION
 	function_name = calculate
 	parameters = 
