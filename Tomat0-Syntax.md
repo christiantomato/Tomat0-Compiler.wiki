@@ -1,29 +1,84 @@
-# TOMAT0 Syntax Rules
-Below are some key syntax rules. 
+# Syntax Rules
+A guide on syntax rules with examples.
 
-### 1. No Delimeters
+### Data Types and Variable Declarations
+There are currently 3 supported types:
+- **int** (integers)
+- **string** (strings)
+- **bool** (booleans)
 
-No multiplie line statements are allowed, therefore no delimeters have to be used
+To declare a variable, you must state type and give an assignment.
 
+ex.
 ```
-int x = 5
-string y = "hello"
-sout(x)
-sout(y)
+int x = 1
+string greeting = "hello"
+bool empty = false
 ```
 
-### 2. Keyword: sout
+### No Delimeters
 
-Used for printing to the terminal.
+Multiple line statements are not allowed. A result of this is that no delimeters (such as a semicolon in java or c) have to be used.
 
-`sout(myVar)`
-
-### 3. Right Chevron Comments
-
-Comments are made with the right chevron.
-
+ex. 
 ```
->this is a comment
->print out the value 
-sout(value)
+~ java, c, etc.
+int x = 1; 
+
+~ tomat0
+int x = 1 
 ```
+
+### Comments
+
+You can write single line comments using the squiggly worm **~** called tilda
+
+ex.
+```
+~ this is a comment
+int x = 1
+```
+
+### Print Statements
+
+You can print any of the supported data types to the terminal using the keyword **print**. You can pass in an expression for integers and booleans, but not strings. 
+
+ex.
+```
+print("hello world") 
+print(x + 2 * 3) 
+print(3 > 10 & 3 < x)
+```
+
+### Main Function
+
+The entry point is specified using the keyword **sprout** followed by a curly brace block. It must be concluded with the key phrase **harvest tomato** to signal the runtime end. 
+
+ex.
+```
+~ entry point
+sprout {
+   int x = 1
+   print(x + 1)
+
+   ~ runtime end
+   harvest tomato
+} 
+
+# Complete Keywords List
+The following words are reserved and cannot be used for identifier names.
+- **int**: Data type.
+- **string**: Data type.
+- **bool**: Data type.
+- func
+- print
+- if
+- while
+- true
+- false
+- is
+- yields
+- harvest
+- sprout
+- tomato
+- throw
