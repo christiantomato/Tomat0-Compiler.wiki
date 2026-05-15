@@ -176,8 +176,9 @@ Rough bullet points on tasks completed, changes made, and things to do.
 - Fixed integer printing. 
 - Generated assembly for binary and unary operations. 
 - Finished compilation pipeline wiki :)
+- Worked on README, SYNTAX, and updated old notes on repo. 
 - Got shadow banned from github for trying to upload my documentation to github pages!!!!!!!!
 
 ### TODO
 - Submit ticket to get unbanned 
-- Generate assembly for strings and functions. 
+- Focus hard on string and function assembly generation. 
