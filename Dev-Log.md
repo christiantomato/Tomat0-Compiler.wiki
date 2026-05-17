@@ -170,7 +170,7 @@ Rough bullet points on tasks completed, changes made, and things to do.
 - Fix integer printing
 - Continue code gen for other ast_nodes (do binary op next). 
 
-### May 14th, 2026:
+## May 14th, 2026:
 
 ### Completed
 - Fixed integer printing. 
@@ -182,3 +182,25 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ### TODO
 - Submit ticket to get unbanned 
 - Focus hard on string and function assembly generation. 
+
+## May 15th, 2026
+
+### Completed
+- Tracking strings and emitting labels in .data for use!
+
+### TODO
+- Subroutines.
+
+## May 16th, 2026
+
+### Completed
+- Subroutines work kind of
+
+### TODO
+- Fix nested subroutines by spilling parameters to the stack. 
+
+## May 17th, 2026
+
+### Completed
+
+### TODO
