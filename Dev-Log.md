@@ -194,7 +194,7 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ## May 16th, 2026
 
 ### Completed
-- Subroutines work kind of
+- Subroutines work kind of.
 
 ### TODO
 - Fix nested subroutines by spilling parameters to the stack. 
