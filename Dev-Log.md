@@ -202,5 +202,14 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ## May 17th, 2026
 
 ### Completed
+- Implemented parameter spill to stack for nested subroutines.
+- Testing lots of programs.
+
+### TODO
+- Implement void functions. 
+
+## May 18th, 2026
+
+### Completed
 
 ### TODO
