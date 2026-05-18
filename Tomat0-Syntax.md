@@ -31,7 +31,7 @@ int x = 1
 
 ### Comments
 
-You can write single line comments using the squiggly worm **~** called tilda
+You can write single line comments using the squiggly worm **~** called _tilda_.
 
 ex.
 ```
@@ -41,13 +41,15 @@ int x = 1
 
 ### Print Statements
 
-You can print any of the supported data types to the terminal using the keyword **print**. You can pass in an expression for integers and booleans, but not strings. 
+You can print any of the supported data types to the terminal using the keyword **print**. You can pass in _factors_ to print statements, but NOT expressions. 
 
 ex.
 ```
+~ valid
 print("hello world") 
-print(x + 2 * 3) 
-print(3 > 10 & 3 < x)
+print(-x) 
+~ invalid
+print(x + 5)
 ```
 
 ### Main Function
