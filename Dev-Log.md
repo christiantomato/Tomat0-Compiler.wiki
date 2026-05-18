@@ -211,5 +211,16 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ## May 18th, 2026
 
 ### Completed
+- Implemented single line function calls (as a way of implementing void functions - you still have to specifiy return and return, but can just not be used)
+- Did a large program test discovering bugs and fixing as needed. 
 
 ### TODO
+- Time for conditionals to finish up the language. 
+
+## May 19th, 2026
+
+### Completed
+
+### TODO
+
+
