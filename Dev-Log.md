@@ -220,6 +220,8 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ## May 19th, 2026
 
 ### Completed
+- Added boolean connectives and comparison operators.
+- Added if and while ast nodes.
 
 ### TODO
 
