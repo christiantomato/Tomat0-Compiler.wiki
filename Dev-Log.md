@@ -222,7 +222,13 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ### Completed
 - Added boolean connectives and comparison operators.
 - Added if and while ast nodes.
+- Added parsing for terminal booleans, if and while, and also added void function support.
 
 ### TODO
+- Implement our conditional parsing functions
+   - static ASTNode* parse_comparison(Parser* parser) 
+   - static ASTNode* parse_equality(Parser* parser) 
+   - static ASTNode* parse_boolean_term(Parser* parser) 
+   - static ASTNode* parse_boolean_expression(Parser* parser)
 
-
+## May 20th, 2026
