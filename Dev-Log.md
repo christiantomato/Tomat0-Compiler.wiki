@@ -247,5 +247,9 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ## May 21st, 2026
 
 ### Completed
+- Implemented tomat0 throw to end runtime. 
+- Syntax highlighting.
 
 ### TODO
+- Documentation on syntax, write examples.
+- Publish syntax extension. 
