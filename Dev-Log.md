@@ -232,3 +232,14 @@ Rough bullet points on tasks completed, changes made, and things to do.
    - static ASTNode* parse_boolean_expression(Parser* parser)
 
 ## May 20th, 2026
+
+### Completed
+- Implemented conditional parsing. 
+- Generated assembly for all new binary operations and logical negation.
+- Generated assembly for if and while loops. 
+- Fixed bug fixes with labels and nesting. 
+
+### TODO
+- tomato throw.
+- test and bug fixes.
+- JSON syntax highlighting.
