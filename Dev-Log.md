@@ -243,3 +243,9 @@ Rough bullet points on tasks completed, changes made, and things to do.
 - tomato throw.
 - test and bug fixes.
 - JSON syntax highlighting.
+
+## May 21st, 2026
+
+### Completed
+
+### TODO
