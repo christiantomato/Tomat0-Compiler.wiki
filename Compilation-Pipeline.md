@@ -39,7 +39,7 @@ Tokens are then written to a CSV for debugging purposes, and freeing the memory 
 
 ```c
 //write all the tokens to a file
-FILE* tokens_file = fopen("output/tokens_output.csv", "w");
+FILE* tokens_file = fopen("output/tokens_output.txt", "w");
 print_list(tokens_file, tokens_list, token_to_str);
 fclose(tokens_file);
 
@@ -131,10 +131,10 @@ fclose(assembly_file);
 ```
 
 ### 2. Assemble and execute
-The assembly file is assembled by gcc, and the binary is executed.
+The assembly file is assembled by clang, and the binary is executed.
 ```c
 //make an executable
-system("gcc output/generated_asm.s -o tomat0executable");
+system("clang output/generated_asm.s -o tomat0executable");
 //move compiled Tomat0 file to output directory
 system("mv tomat0executable output");
 //execute
