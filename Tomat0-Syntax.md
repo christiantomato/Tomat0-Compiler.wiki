@@ -40,6 +40,14 @@ Relational Operators:
 # Syntax Rules
 A guide on syntax rules with examples.
 
+## Comments
+
+You can write single line comments using the squiggly worm **~** called _tilda_.
+```
+~ this is a comment
+int x = 1
+```
+
 ## Data Types and Variable Declarations
 There are currently 3 supported data types:
 - **int** (integers)
@@ -49,14 +57,13 @@ There are currently 3 supported data types:
 ### Declaring a Variable
 Use the type keyword followed by an identifier name and assignment. Identifier names must start with an alphabetical character, and can then be any alphanumeric combination. 
 
-✅ Valid Examples:
 ```
+~ VALID EXAMPLES:
 int x1 = 1
 string myGreeting = "hello"
 bool empty = false
-```
-❌ Invalid Examples:
-```
+
+~ INVALID EXAMPLES:
 int 10x = 3
 string my_greeting = "hi"
 bool is empty = true
@@ -69,10 +76,6 @@ bool x = true
 bool y = 1
 ```
 
-### Boolean and Arithmetic Expressions
-The following operators are supported by Tomat0:
-
-
 ### Strings
 There are no operations you can do with strings and they are immutable so they cannot be reassigned.
 ```
@@ -83,8 +86,6 @@ msg = "goodbye world" ❌
 ## No Delimeters
 
 Multiple line statements are not allowed. A result of this is that no delimeters (such as a semicolon in java or c) have to be used.
-
-ex. 
 ```
 ~ java, c, etc.
 int x = 1; 
@@ -93,27 +94,19 @@ int x = 1;
 int x = 1 
 ```
 
-### Comments
-
-You can write single line comments using the squiggly worm **~** called _tilda_.
-
-ex.
-```
-~ this is a comment
-int x = 1
-```
-
 ### Print Statements
 
-You can print any of the supported data types to the terminal using the keyword **print**. You can pass in _factors_ to print statements, but NOT expressions. 
+You can print any of the supported data types to the terminal using the keyword **print**. You can pass in _factors_ to print statements, but NOT _expressions_. 
 
 ex.
 ```
-~ valid
+~ VALID EXAMPLES:
 print("hello world") 
-print(-x) 
-~ invalid
+print(-x)
+ 
+~ INVALID EXAMPLES:
 print(x + 5)
+print(10 < x)
 ```
 
 ### Main Function
@@ -124,8 +117,7 @@ ex.
 ```
 ~ entry point
 sprout {
-   int x = 1
-   print(x + 1)
+   print("hello, world!)
 
    ~ runtime end
    harvest tomato
@@ -133,9 +125,6 @@ sprout {
 ```
 
 ### Conditional Statements
-//TODO
-
-### Global Scope
 //TODO
 
 ### Function Declarations and Calls
