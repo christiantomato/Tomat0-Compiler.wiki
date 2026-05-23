@@ -45,7 +45,6 @@ A guide on syntax rules with examples.
 You can write single line comments using the squiggly worm **~** called _tilda_.
 ```
 ~ this is a comment
-int x = 1
 ```
 
 ## Data Types and Variable Declarations
