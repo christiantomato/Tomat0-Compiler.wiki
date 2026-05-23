@@ -74,12 +74,18 @@ Booleans are really just integers under the hood. You can assign booleans values
 bool x = true
 bool y = 1
 ```
+You can also assign any expression to integer or boolean variables
+```
+int x = (3 * (2 - 45) + -(10 / 2))
+bool y = not(x < 10 or x equals 5)
+```
 
 ### Strings
 There are no operations you can do with strings and they are immutable so they cannot be reassigned.
 ```
 string msg = "hello world"
-msg = "goodbye world" ❌
+~ INVALID REASSIGNMENT:
+msg = "goodbye world" 
 ```
 
 ## No Delimeters
