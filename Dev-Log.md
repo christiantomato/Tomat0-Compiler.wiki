@@ -253,3 +253,20 @@ Rough bullet points on tasks completed, changes made, and things to do.
 ### TODO
 - Documentation on syntax, write examples.
 - Publish syntax extension. 
+
+## May 22nd, 2026
+
+### Completed
+- Examples and main.tmt program.
+- Lots of register allocation bug fixing and backslash escape sequence.
+
+### TODO
+- Syntax Documentation
+
+## May 23rd, 2026
+
+### Completed
+- Documented Syntax Wiki
+
+### TODO
+- Now just wait to get unbanned to publish extension and deploy pages documentation!
