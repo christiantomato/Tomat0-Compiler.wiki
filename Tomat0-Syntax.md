@@ -129,8 +129,18 @@ sprout {
 } 
 ```
 
-### Conditional Statements
-//TODO
+## Conditionals and Scope
 
-### Function Declarations and Calls
-//TODO
+### If Statements
+
+### While Loops
+
+## Function Declarations and Calls
+
+### Declaring a Function
+- Talk unique ID's.
+
+### Calling a Function
+- Talk limitation
+
+## Throw Tomato!
