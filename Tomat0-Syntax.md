@@ -54,7 +54,7 @@ There are currently 3 supported data types:
 - **bool** (booleans)
 
 ### Declaring a Variable
-Use the type keyword followed by an identifier name and assignment. Identifier names must start with an alphabetical character, and can then be any alphanumeric combination. 
+Use the type keyword followed by an identifier name and assignment. Identifier names must start with an alphabetical character, and can then be any alphanumeric combination. Identifiers must be unique in their _scope_, and can never be a keyword or function name. 
 
 ```
 ~ VALID EXAMPLES:
@@ -101,9 +101,7 @@ int x = 1
 
 ### Print Statements
 
-You can print any of the supported data types to the terminal using the keyword **print**. You can pass in _factors_ to print statements, but NOT _expressions_. 
-
-ex.
+You can print any of the supported data types to the terminal using the keyword **print**. You can pass in _factors_ to print statements, but NOT _expressions_ (this is due to needing to resolve the print type to emit correct code, since different for integers and strings). 
 ```
 ~ VALID EXAMPLES:
 print("hello world") 
@@ -117,8 +115,6 @@ print(10 < x)
 ### Main Function
 
 The entry point is specified using the keyword **sprout** followed by a curly brace block. It must be concluded with the key phrase **harvest tomato** to signal the runtime end. 
-
-ex.
 ```
 ~ entry point
 sprout {
@@ -132,15 +128,60 @@ sprout {
 ## Conditionals and Scope
 
 ### If Statements
+You can conditionally execute a code block using the if keyword. An else statement is optional. 
+```
+if(x > 3) {
+    ~ code to execute...
+
+}
+else {
+    if(x < 10 or x < 5) {
+        ~ nested if
+    }
+}
+```
 
 ### While Loops
+Very similar to if statements. Specify a condition and block to execute. Condition is checked first before execution.
+```
+while(not(x or y)) {
+    ~ code to execute...
+}
+```
 
 ## Function Declarations and Calls
+You can create a function which returns any of the 3 supported types, or a function that doesn't return anything. All parameter passing is done by value and you cannot pass by reference. 
 
 ### Declaring a Function
-- Talk unique ID's.
+To declare a function, use the **func** keyword specified by an identifier and parameter list. Use keyword **yields** to specify return type (if any). If returning, use keyword **harvest** followed by the return value. 
+```
+func add(int x, int y) yields int {
+    harvest x + y
+}
+```
 
-### Calling a Function
-- Talk limitation
+### Calling a Function and Parameter Passing
+To call a function, specify identifier name and parameters to use. 
+
+Unfortunately, when calling a function you mustn't do so during an expression, as it clobbers currently used register values (bad implementation by me). To work around this, save any function call result to an intermediate before working with it. 
+```
+~ INVALID
+int z = n * add(1, 2)
+
+~ VALID
+int temp = add(1, 2)
+int z = n * temp
+```
 
 ## Throw Tomato!
+The **throw tomato** instruction is meant to be used like an exception throw. Use it to end runtime on any exceptions. 
+```
+if(grade < 0 or grade > 100) {
+    print("not a valid mark")
+    throw tomato
+}
+```
+
+# The End
+:D
+
