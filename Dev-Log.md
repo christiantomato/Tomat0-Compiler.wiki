@@ -270,3 +270,11 @@ Rough bullet points on tasks completed, changes made, and things to do.
 
 ### TODO
 - Now just wait to get unbanned to publish extension and deploy pages documentation!
+
+## May 28th, 2026
+
+### Completed 
+- Finished all wiki docs and pushed final Doxygen
+
+### TODO
+- Waiting to be unbanned :]
