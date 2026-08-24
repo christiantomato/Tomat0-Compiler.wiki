@@ -18,7 +18,7 @@ This is the first phase in the compilation process. The source code is turned in
 - [lexer.h](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/include/lexer.h) / [lexer.c](https://github.com/christiantomato/Tomat0-Compiler/blob/main/src/lexer.c)
 
 ### 1. Read Source Code.
-In the main entry point, main.c, we start by reading the reading the source code in the .tmt file using file_reader.h. 
+In the main entry point, main.c, we start by reading the source code in the .tmt file using file_reader.h. 
 
 ```c
 //read tomat0 source code from file
