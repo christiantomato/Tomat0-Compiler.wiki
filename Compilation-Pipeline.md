@@ -103,7 +103,7 @@ free_list(tokens_list, free_token_wrapper);
 free_parser(my_parser);
 ```
 
-# ARM Code Generation
+# 3. ARM Code Generation
 
 ## Overview: 
 This is the final phase of the compilation process. The abstract syntax tree is traversed in a single pass to emit ARM64 assembly instructions. This pass handles the full life cycle of execution: constructing and collapsing stack frames, managing variable storage, and computing values.
